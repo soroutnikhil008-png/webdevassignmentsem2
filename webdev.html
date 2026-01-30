@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Event Dashboard</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #5fc9c9;
+      text-align: center;
+      padding: 20px;
+    }
+    input, select, textarea, button {
+      width: 90%;
+      padding: 8px;
+      margin: 5px;
+    }
+
+    #events div {
+      border: 1px solid black;
+      margin: 5px;
+      padding: 8px;
+      border-radius: 6px;
+      background: #f2f2f2;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>🎯 Smart Event Dashboard</h2>
+
+<div class="box">
+  <h3>Add New Event</h3>
+
+  <input type="text" id="title" placeholder="Event Title">
+  <input type="date" id="date">
+<textarea id="desc" placeholder="Description"></textarea>
+
+  <button onclick="addEvent()">Add Event</button>
+</div>
+
+<div class="box">
+  <h3>My Events</h3>
+
+  <button onclick="clearEvents()">Clear All</button>
+  <button onclick="addSample()">Sample</button>
+
+  <div id="events">No events yet</div>
+</div>
+
+<div class="box">
+  <h3>DOM Manipulation Demo</h3>
+  <input id="keyInput" placeholder="Press any key">
+  <p id="keyText">You Pressed: none</p>
+</div>
+
+<script>
+const eventContainer = document.getElementById("events");
+
+
+function addEvent() {
+  const title = document.getElementById("title").value;
+  const date = document.getElementById("date").value;
+  const category = document.getElementById("category").value;
+  const desc = document.getElementById("desc").value;
+
+  if (title === "") {
+    alert("Enter title");
+    return;
+  }
+/script>
+
+</body>
+</html>
